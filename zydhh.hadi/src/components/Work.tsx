@@ -6,6 +6,7 @@ import { BriefcaseIcon, ExternalIcon, GridIcon } from "@/components/Icons";
 import elvoraImg from "@/assets/elvora.png";
 import meliqoImg from "@/assets/meliqo.png";
 import alreemImg from "@/assets/alreem.png";
+import ventureshoreImg from "@/assets/ventureshore.png";
 import qorvodeImg from "@/assets/qorvode.webp";
 
 const projectImages: Record<string, string> = {
@@ -13,6 +14,7 @@ const projectImages: Record<string, string> = {
   meliqo: meliqoImg,
   alreem: alreemImg,
   qorvode: qorvodeImg,
+  ventureshore: ventureshoreImg,
 };
 
 const Work = () => {

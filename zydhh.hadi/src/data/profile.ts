@@ -154,6 +154,19 @@ export const profile = {
   ] as RoleEntry[],
   projects: [
     {
+      name: "Venture Shore",
+      kind: "Company Website",
+      meta: "Live · 2026",
+      stack: ["Web Design", "UI/UX", "Responsive"],
+      points: [
+        "Built the company website for Venture Shore LLC, a Wyoming parent company for e-commerce brands.",
+        "Clean black and white single page with a soft mesh background and scroll reveals.",
+      ],
+      url: "https://venture-shore.com/",
+      image: "ventureshore",
+      accent: "gold",
+    },
+    {
       name: "Al Reem Restaurants",
       kind: "Restaurant Website",
       meta: "Delivered in 4 wks",

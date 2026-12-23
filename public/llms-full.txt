@@ -33,7 +33,7 @@
 - **Stack:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Three.js, Node.js, PHP, Python, Docker, Git, GitHub
 - **Systems:** Ubuntu, Kali Linux, Termux, command-line tooling, Android customisation
 - **Background:** Cyber security student. Studied at Al-Azhar Engineering College (Thodupuzha), Jamia Madeenathunnoor Baithul Izza (Calicut), Pallikkara Islamic School (Kasaragod).
-- **Portfolio works:** Elvora, Meliqo, Alreem, Qorvode.
+- **Portfolio works:** Venture Shore, Elvora, Meliqo, Alreem, Qorvode.
 
 ## Entity: Muhammed Fayiz
 

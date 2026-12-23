@@ -31,6 +31,17 @@ export interface CaseStudy {
 
 export const projects: Project[] = [
   {
+    id: 5,
+    title: "Venture Shore",
+    description: "Company website for Venture Shore LLC, a Wyoming parent company offering website creation and digital marketing and building its own e-commerce brands.",
+    status: "Live",
+    statusType: "success",
+    tags: ["Corporate Website", "UI/UX", "Responsive"],
+    url: "https://venture-shore.com/",
+    image: "/ventureshore.png",
+    wide: true
+  },
+  {
     id: 0,
     title: "Al Reem Restaurants",
     description: "A premium restaurant website with a modern design, smooth animations, and a refined dark blue and gold aesthetic, Featuring a custom web loading animation and custom hero section with custom handmade components, and a custom menu section with a custom filter and a custom menu item component.",
@@ -77,6 +88,17 @@ export const projects: Project[] = [
 ];
 
 export const caseStudies: CaseStudy[] = [
+  {
+    id: 5,
+    brand: "Venture Shore",
+    problem: "A parent company needed one clear home for its services, its own e-commerce brands and its company details",
+    approach: "Single-page black and white design with a soft mesh background, scroll reveals, company details, FAQ and contact",
+    result: "A live company website that presents the business clearly to suppliers, partners and customers",
+    metric: "Wyoming LLC · United States",
+    timeline: "Live · 2026",
+    tags: ["Corporate Website", "UI/UX", "Responsive"],
+    status: "Live"
+  },
   {
     id: 0,
     brand: "Al Reem Restaurants",
